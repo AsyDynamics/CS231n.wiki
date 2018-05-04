@@ -7,9 +7,10 @@ A new approach is developed, composed of
 * score function - maps the raw data to class scores
 * loss function - quantifies the agreement between the predicted scores and the ground truth labels
 
+
 1. Mapping from image to label
 * f(x,w,b)=w*x+b
-* N example, D pixel, K class; w[K*D], b[k*1]
+* N example, D pixel, K class; w[K\*D], b[k\*1]
 
 2. Interpreting a linear classifier
 * Analogy of images as high-dimensional points
@@ -18,4 +19,6 @@ A new approach is developed, composed of
 * Image data processing - normalize the input or center the data by subtracting the mean from every feature
 
 3. Loss function
-1. Multiclass support vector machine loss (SVM)
+
+4. Multiclass support vector machine loss (SVM)
+SVM wants to correct class for each image to have a score higher than the incorrect class be fixed margin. 
