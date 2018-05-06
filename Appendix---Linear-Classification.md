@@ -21,4 +21,5 @@ A new approach is developed, composed of
 3. Loss function
 
 4. Multiclass support vector machine loss (SVM)
-SVM wants to correct class for each image to have a score higher than the incorrect class be fixed margin. 
+SVM wants to correct class for each image to have a score higher than the incorrect class be fixed margin， notation /delta. SVM wants the outcome to be lower.
+
