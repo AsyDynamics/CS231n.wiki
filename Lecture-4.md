@@ -5,4 +5,9 @@
 * max gate - gradient router
 * mul gate - gradient switcher
 * Jacobian matrix
+* API forward backward
 
+## Neural netword
+* before: linear score function
+* now, with multiple layer
+* activation function, many types
