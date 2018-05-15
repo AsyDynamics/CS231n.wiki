@@ -4,3 +4,9 @@
 * Now the value of Y could be -inf to +inf, the neuron doesn't know the bounds to fire
 * Then the activation function is introduced for this purpose
 * Multiple types of activation function, step function, sigmoid function, linear function, tanh function, ReLu function (max(0,output))
+
+## Notes 1
+### Single neuron as linear classifier 
+* Binary Softmax classifier
+* Binary SVM
+* Regularization interpretation
