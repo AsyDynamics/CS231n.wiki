@@ -13,6 +13,7 @@
 * new_weight = existing_weight — learning_rate * gradient
 * Lower value - slower travel along the downward slope
 * Better way to determine the learning rate - start with a rather low rate, increase it linearly or exponentially at each iteration
+* In keras, use 
 
 
 ## Notes 1
