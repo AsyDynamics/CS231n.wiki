@@ -24,3 +24,5 @@
 
 ## Lecture 6
 * Small (random) weights may work fine with small neural networks, but when it gets larger or deeper, all activations become zero. 
+
+### Cross validation
