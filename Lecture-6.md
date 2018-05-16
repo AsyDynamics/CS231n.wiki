@@ -26,3 +26,7 @@
 * Small (random) weights may work fine with small neural networks, but when it gets larger or deeper, all activations become zero. 
 
 ### Cross validation
+### Data preprocessing
+### Batch normalization
+### Babysitting learning process
+### Hyperparameter searching
