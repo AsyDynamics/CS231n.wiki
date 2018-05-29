@@ -21,4 +21,18 @@ balabala
 * train the network
 * change weights from place holder to variables
 * assign and update weighs using learning rate*gradients
-* 
+* use optimizer, predefined loss, initializer
+#### Tensorboard
+
+
+### Keras
+* define model object as a sequence of layers
+* define optimizer
+* build the model, specify the loss function
+* train the model
+
+### PyTorch
+
+### Caffe
+
+### Caffe2
