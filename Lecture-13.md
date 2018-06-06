@@ -12,7 +12,7 @@ Example: Clustering, dimensionality reduction, feature learning, density estimat
 Given training data, generate new samples from same distribution <br>
 * GAN
 * PixelRNN/CNN
-* Variational autoecoder
+* Variational autoecoder VAE
 <br>
 ### PixelCNN
 
